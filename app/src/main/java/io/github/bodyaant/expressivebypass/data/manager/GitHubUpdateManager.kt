@@ -1,0 +1,259 @@
+package io.github.bodyaant.expressivebypass.data.manager
+
+import androidx.annotation.Keep
+import io.github.bodyaant.expressivebypass.BuildConfig
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.net.HttpURLConnection
+import java.net.URL
+import java.nio.charset.StandardCharsets
+
+class GitHubUpdateManager(
+    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO,
+) {
+    private val _updateCheckState = MutableStateFlow<UpdateCheckState>(UpdateCheckState.Idle)
+    val updateCheckState: StateFlow<UpdateCheckState> = _updateCheckState.asStateFlow()
+
+    private val checkMutex = Mutex()
+
+    suspend fun checkForUpdatesWithState(isManual: Boolean) {
+        if (isManual) {
+            checkMutex.withLock {
+                runUpdateCheckWithState(isManual = true)
+            }
+        } else {
+            if (!checkMutex.tryLock()) return
+            try {
+                runUpdateCheckWithState(isManual = false)
+            } finally {
+                checkMutex.unlock()
+            }
+        }
+    }
+
+    private suspend fun runUpdateCheckWithState(isManual: Boolean) {
+        try {
+            if (isManual) _updateCheckState.value = UpdateCheckState.Checking
+            _updateCheckState.value = when (val result = checkForUpdates()) {
+                is UpdateResult.NewUpdate -> UpdateCheckState.NewUpdate(result.release)
+                is UpdateResult.NoUpdate -> if (isManual) UpdateCheckState.NoUpdate else UpdateCheckState.Idle
+                is UpdateResult.Error -> if (isManual) UpdateCheckState.Error(result.message) else UpdateCheckState.Idle
+            }
+        } catch (e: CancellationException) {
+            if (_updateCheckState.value == UpdateCheckState.Checking) {
+                _updateCheckState.value = UpdateCheckState.Idle
+            }
+            throw e
+        }
+    }
+
+    fun resetUpdateCheckState() {
+        _updateCheckState.value = UpdateCheckState.Idle
+    }
+
+    suspend fun checkForUpdates(): UpdateResult = withContext(ioDispatcher) {
+        var connection: HttpURLConnection? = null
+        try {
+            val url = URL("https://api.github.com/repos/bodyaant/Expressive-Bypass/releases/latest")
+            connection = (url.openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Accept", "application/vnd.github.v3+json")
+                setRequestProperty("User-Agent", "ExpressiveBypass-Android-App")
+                connectTimeout = 8000
+                readTimeout = 8000
+            }
+
+            val responseCode = connection.responseCode
+            when (responseCode) {
+                HttpURLConnection.HTTP_OK -> {
+                    val responseBody = connection.inputStream.use { stream ->
+                        BufferedReader(InputStreamReader(stream, StandardCharsets.UTF_8)).use { reader ->
+                            reader.readText()
+                        }
+                    }
+
+                    if (responseBody.isBlank()) {
+                        return@withContext UpdateResult.Error("Empty response body")
+                    }
+
+                    val release = parseRelease(responseBody)
+                    val currentVersion = BuildConfig.VERSION_NAME
+                    val latestVersion = release.tagName
+
+                    if (latestVersion != null && isNewerVersion(latestVersion, currentVersion)) {
+                        UpdateResult.NewUpdate(release)
+                    } else {
+                        UpdateResult.NoUpdate
+                    }
+                }
+                HttpURLConnection.HTTP_NOT_FOUND -> {
+                    UpdateResult.NoUpdate
+                }
+                HttpURLConnection.HTTP_FORBIDDEN, 429 -> {
+                    val remaining = connection.getHeaderField("X-RateLimit-Remaining")?.trim()
+                    if (responseCode == 429 || remaining == "0") {
+                        UpdateResult.Error("GitHub API rate limit exceeded. Please try again later.")
+                    } else {
+                        UpdateResult.Error("GitHub API access forbidden (HTTP $responseCode)")
+                    }
+                }
+                else -> {
+                    UpdateResult.Error("API error code: $responseCode")
+                }
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            UpdateResult.Error(e.localizedMessage ?: "Network connection error")
+        } finally {
+            connection?.disconnect()
+        }
+    }
+
+    private fun parseRelease(json: String): GitHubRelease {
+        val obj = JSONObject(json)
+        val assetsArray = obj.optJSONArray("assets")
+        val assets = if (assetsArray != null) {
+            buildList(assetsArray.length()) {
+                for (i in 0 until assetsArray.length()) {
+                    val assetObj = assetsArray.optJSONObject(i) ?: continue
+                    add(
+                        GitHubAsset(
+                            name = assetObj.optNullableString("name"),
+                            browserDownloadUrl = assetObj.optNullableString("browser_download_url"),
+                            size = if (assetObj.isNull("size")) null else assetObj.optLong("size"),
+                        ),
+                    )
+                }
+            }
+        } else {
+            emptyList()
+        }
+
+        return GitHubRelease(
+            tagName = obj.optNullableString("tag_name"),
+            name = obj.optNullableString("name"),
+            body = obj.optNullableString("body"),
+            htmlUrl = obj.optNullableString("html_url"),
+            publishedAt = obj.optNullableString("published_at"),
+            assets = assets,
+        )
+    }
+
+    private fun JSONObject.optNullableString(key: String): String? =
+        if (!has(key) || isNull(key)) null else optString(key)
+
+    internal fun isNewerVersion(latest: String, current: String): Boolean {
+        val latestSemVer = parseSemVer(latest) ?: return false
+        val currentSemVer = parseSemVer(current) ?: return false
+        return latestSemVer > currentSemVer
+    }
+
+    private data class SemVer(
+        val core: List<Int>,
+        val preRelease: String?,
+    ) : Comparable<SemVer> {
+        override fun compareTo(other: SemVer): Int {
+            val maxLen = maxOf(core.size, other.core.size)
+            for (i in 0 until maxLen) {
+                val a = core.getOrElse(i) { 0 }
+                val b = other.core.getOrElse(i) { 0 }
+                if (a != b) return a.compareTo(b)
+            }
+            if (preRelease == null && other.preRelease == null) return 0
+            if (preRelease == null && other.preRelease != null) return 1
+            if (preRelease != null && other.preRelease == null) return -1
+
+            val aIdentifiers = preRelease!!.split(".")
+            val bIdentifiers = other.preRelease!!.split(".")
+            val preLen = minOf(aIdentifiers.size, bIdentifiers.size)
+            for (i in 0 until preLen) {
+                val aId = aIdentifiers[i]
+                val bId = bIdentifiers[i]
+                val aNum = aId.toLongOrNull()
+                val bNum = bId.toLongOrNull()
+                val cmp = when {
+                    aNum != null && bNum != null -> aNum.compareTo(bNum)
+                    aNum != null && bNum == null -> -1 // Numeric identifiers have lower precedence than non-numeric
+                    aNum == null && bNum != null -> 1
+                    else -> aId.compareTo(bId, ignoreCase = true)
+                }
+                if (cmp != 0) return cmp
+            }
+            return aIdentifiers.size.compareTo(bIdentifiers.size)
+        }
+    }
+
+    private fun parseSemVer(rawVersion: String): SemVer? {
+        var cleaned = rawVersion.trim()
+        if (cleaned.isEmpty()) return null
+        while (cleaned.startsWith("v", ignoreCase = true)) {
+            cleaned = cleaned.substring(1).trim()
+        }
+        if (cleaned.isEmpty()) return null
+
+        val withoutBuildMeta = cleaned.substringBefore('+')
+        val corePart = withoutBuildMeta.substringBefore('-').trim()
+        val preReleasePart = if ('-' in withoutBuildMeta) {
+            withoutBuildMeta.substringAfter('-').trim().takeIf { it.isNotEmpty() }
+        } else {
+            null
+        }
+
+        if (corePart.isEmpty()) return null
+        val segments = corePart.split('.')
+        val parsedSegments = ArrayList<Int>(segments.size)
+        var effectivePreRelease = preReleasePart
+        for ((index, segment) in segments.withIndex()) {
+            val trimmedSeg = segment.trim()
+            if (trimmedSeg.isEmpty()) return null
+            if (trimmedSeg.all { it.isDigit() }) {
+                val num = trimmedSeg.toIntOrNull() ?: return null
+                parsedSegments.add(num)
+            } else if (index == segments.lastIndex && effectivePreRelease == null) {
+                val numPrefix = trimmedSeg.takeWhile { it.isDigit() }
+                val suffix = trimmedSeg.substring(numPrefix.length).trim()
+                val num = numPrefix.toIntOrNull() ?: return null
+                if (suffix.isEmpty()) return null
+                parsedSegments.add(num)
+                effectivePreRelease = suffix
+            } else {
+                return null
+            }
+        }
+        return if (parsedSegments.isNotEmpty()) SemVer(parsedSegments, effectivePreRelease) else null
+    }
+
+    sealed class UpdateResult {
+        data class NewUpdate(val release: GitHubRelease) : UpdateResult()
+        data object NoUpdate : UpdateResult()
+        data class Error(val message: String) : UpdateResult()
+    }
+}
+
+@Keep
+data class GitHubRelease(
+    val tagName: String?,
+    val name: String?,
+    val body: String?,
+    val htmlUrl: String?,
+    val publishedAt: String? = null,
+    val assets: List<GitHubAsset>? = emptyList(),
+)
+
+@Keep
+data class GitHubAsset(
+    val name: String?,
+    val browserDownloadUrl: String?,
+    val size: Long?,
+)

@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BypassYou"
+rootProject.name = "ExpressiveBypass"
 include(":app")

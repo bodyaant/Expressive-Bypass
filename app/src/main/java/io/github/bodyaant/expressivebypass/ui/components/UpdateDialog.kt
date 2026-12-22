@@ -1,0 +1,227 @@
+package io.github.bodyaant.expressivebypass.ui.components
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AutoAwesome
+import androidx.compose.material.icons.outlined.Download
+import androidx.compose.material3.BottomSheetDefaults
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalWindowInfo
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.PreviewLightDark
+import androidx.compose.ui.unit.dp
+import io.github.bodyaant.expressivebypass.R
+import io.github.bodyaant.expressivebypass.data.manager.GitHubRelease
+import io.github.bodyaant.expressivebypass.ui.components.markdown.MarkdownRenderer
+import io.github.bodyaant.expressivebypass.ui.designsystem.AppBottomSheet
+import io.github.bodyaant.expressivebypass.ui.designsystem.AppSheetContent
+import io.github.bodyaant.expressivebypass.ui.theme.ExpressiveBypassTheme
+import io.github.bodyaant.expressivebypass.ui.theme.Spacing
+import io.github.bodyaant.expressivebypass.ui.theme.subContainer
+import kotlinx.coroutines.launch
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun UpdateBottomSheet(
+    release: GitHubRelease,
+    onDismissRequest: () -> Unit,
+    onDownload: ((GitHubRelease) -> Unit)? = null,
+) {
+    val context = LocalContext.current
+    val density = LocalDensity.current
+    val screenHeight = with(density) { LocalWindowInfo.current.containerSize.height.toDp() }
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val scope = rememberCoroutineScope()
+
+    val hideAndDismiss: () -> Unit = {
+        scope.launch {
+            try {
+                sheetState.hide()
+            } finally {
+                onDismissRequest()
+            }
+        }
+    }
+
+    AppBottomSheet(
+        onDismissRequest = onDismissRequest,
+        sheetState = sheetState,
+    ) {
+        UpdateSheetBody(
+            release = release,
+            modifier = Modifier.heightIn(max = screenHeight * 0.9f),
+            onLater = hideAndDismiss,
+            onDownload = {
+                if (onDownload != null) {
+                    onDownload(release)
+                } else {
+                    UpdateDownloadHelper.openUpdateDownload(context, release)
+                }
+                hideAndDismiss()
+            },
+        )
+    }
+}
+
+@Composable
+private fun UpdateSheetBody(
+    release: GitHubRelease,
+    onLater: () -> Unit,
+    onDownload: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier = modifier.fillMaxWidth()) {
+        Column(
+            modifier = Modifier
+                .weight(1f, fill = false)
+                .verticalScroll(rememberScrollState()),
+        ) {
+            UpdateHeaderSection(tagName = release.tagName.orEmpty())
+
+            val body = release.body
+            if (!body.isNullOrBlank()) {
+                MarkdownRenderer(
+                    content = body,
+                    containerColor = MaterialTheme.colorScheme.subContainer,
+                )
+            }
+
+            Spacer(modifier = Modifier.height(Spacing.lg))
+        }
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = Spacing.lg),
+            horizontalArrangement = Arrangement.spacedBy(Spacing.md),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            OutlinedButton(
+                onClick = onLater,
+                modifier = Modifier.weight(1f),
+            ) {
+                Text(text = stringResource(R.string.update_dialog_later))
+            }
+
+            Button(
+                onClick = onDownload,
+                modifier = Modifier.weight(1.4f),
+            ) {
+                Icon(
+                    imageVector = Icons.Outlined.Download,
+                    contentDescription = null,
+                    modifier = Modifier.size(ButtonDefaults.IconSize),
+                )
+                Spacer(modifier = Modifier.width(ButtonDefaults.IconSpacing))
+                Text(text = stringResource(R.string.update_dialog_download))
+            }
+        }
+    }
+}
+
+@Composable
+private fun UpdateHeaderSection(
+    tagName: String,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(bottom = Spacing.lg),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Surface(
+            modifier = Modifier.size(64.dp),
+            shape = CircleShape,
+            color = MaterialTheme.colorScheme.primaryContainer,
+        ) {
+            Box(contentAlignment = Alignment.Center) {
+                Icon(
+                    imageVector = Icons.Outlined.AutoAwesome,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                    modifier = Modifier.size(32.dp),
+                )
+            }
+        }
+
+        Spacer(modifier = Modifier.height(Spacing.lg))
+
+        Text(
+            text = stringResource(R.string.update_dialog_title),
+            style = MaterialTheme.typography.headlineSmall,
+            textAlign = TextAlign.Center,
+        )
+
+        if (tagName.isNotEmpty()) {
+            Spacer(modifier = Modifier.height(Spacing.sm))
+            Surface(
+                color = MaterialTheme.colorScheme.secondaryContainer,
+                shape = CircleShape,
+            ) {
+                Text(
+                    text = tagName,
+                    modifier = Modifier.padding(horizontal = Spacing.md, vertical = Spacing.xs),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSecondaryContainer,
+                )
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@PreviewLightDark
+@Composable
+private fun UpdateBottomSheetPreview() {
+    ExpressiveBypassTheme(dynamicColor = false) {
+        Surface(
+            shape = BottomSheetDefaults.ExpandedShape,
+            color = BottomSheetDefaults.ContainerColor,
+        ) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                BottomSheetDefaults.DragHandle()
+                AppSheetContent(title = null) {
+                    UpdateSheetBody(
+                        release = GitHubRelease(
+                            tagName = "v1.1.0",
+                            name = "v1.1.0",
+                            body = "## What's new\n- Added About screen and update checker #12\n- Improved **call screening** reliability",
+                            htmlUrl = "https://github.com/bodyaant/Expressive-Bypass/releases/tag/v1.1.0",
+                        ),
+                        onLater = {},
+                        onDownload = {},
+                    )
+                }
+            }
+        }
+    }
+}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- App Information -->
-    <string name="app_name">BypassYou</string>
+    <string name="app_name" translatable="false">Expressive Bypass</string>
     <string name="app_subtitle">Never miss important calls in Do Not Disturb</string>
 
     <!-- Main Screen & Service Toggle -->
@@ -31,7 +31,7 @@
     <string name="health_card_title">System permissions</string>
     <string name="health_optimal">All set up and working properly</string>
     <string name="health_needs_action">Setup incomplete — tap below to fix</string>
-    <string name="health_badge_100">Healthy</string>
+    <string name="health_badge_100">All set</string>
     <string name="health_badge_attention">Action required</string>
 
     <!-- Battery Optimization -->
@@ -108,6 +108,11 @@
     <string name="theme_light_desc">Always use light appearance</string>
     <string name="theme_dark_desc">Always use dark appearance</string>
 
+    <!-- Language Selector -->
+    <string name="settings_language">Language</string>
+    <string name="language_dialog_title">Select language</string>
+    <string name="language_system">System language</string>
+
     <!-- VIP Contacts Section -->
     <string name="vip_section_title">VIP contacts</string>
     <string name="vip_empty_title">No VIP contacts yet</string>
@@ -147,7 +152,7 @@
     <string name="day_sun">Sun</string>
 
     <!-- Foreground Notification -->
-    <string name="notification_title">BypassYou is active</string>
+    <string name="notification_title">Expressive Bypass is active</string>
     <string name="notification_desc">VIP calls will ring through Do Not Disturb</string>
     <string name="notification_channel_name">Background Protection Service</string>
     <string name="notification_channel_desc">Keeps the service running in the background to detect VIP calls</string>
@@ -155,6 +160,13 @@
     <!-- Quick Settings Tile -->
     <string name="tile_subtitle_active">Active (%1$d VIP)</string>
     <string name="tile_subtitle_inactive">Off</string>
+    <string name="qs_tile_title">Quick Settings tile</string>
+    <string name="qs_tile_desc">Toggle call bypass right from the notification shade</string>
+    <string name="qs_tile_added_desc">Added to Quick Settings</string>
+    <string name="qs_tile_action_add">Add</string>
+    <string name="qs_tile_result_added">Quick Settings tile added</string>
+    <string name="qs_tile_result_already_added">Tile is already in Quick Settings</string>
+    <string name="qs_tile_result_error">Couldn\'t add automatically — add it from the Quick Settings editor</string>
 
     <!-- Accessibility / Actions -->
     <string name="cd_open_menu">Open menu</string>
@@ -166,5 +178,53 @@
     <string name="who_can_reach_title">Who can reach you</string>
     <string name="sound_and_rules_title">Sound &amp; schedule</string>
     <string name="system_and_logs_title">Activity &amp; system</string>
-    <string name="aosp_footer_info">BypassYou automatically raises ringer volume for incoming calls from selected contacts and restores Silent or Do Not Disturb mode as soon as the call ends.</string>
+    <string name="aosp_footer_info">Expressive Bypass automatically raises ringer volume for incoming calls from selected contacts and restores Silent or Do Not Disturb mode as soon as the call ends.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">About the app</string>
+    <string name="about_app_desc">Version, developer, and updates</string>
+    <string name="about_update_badge">Update</string>
+    <string name="about_developer_role">Developer</string>
+    <string name="about_copy_version">Copy version</string>
+    <string name="about_version_copied">Version info copied to clipboard</string>
+    <string name="copied_short">Copied</string>
+    <string name="link_github" translatable="false">GitHub</string>
+    <string name="link_telegram" translatable="false">Telegram</string>
+    <string name="about_section_project">Project &amp; updates</string>
+    <string name="about_update_available">New version available: %1$s</string>
+    <string name="about_report_bug">Report a bug</string>
+    <string name="about_report_bug_desc">Open an issue or suggest a feature on GitHub</string>
+    <string name="about_licenses">Open-source licenses</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 and third-party libraries</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass is free, copyleft open-source software. You are free to run, study, share, and modify it under GPLv3.</string>
+    <string name="about_license_view_full">View full license on GitHub</string>
+    <string name="about_libraries_title">Third-party libraries</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Check for updates</string>
+    <string name="settings_check_updates_desc">Check GitHub for a newer version</string>
+    <string name="settings_check_updates_on_start">Check for updates on launch</string>
+    <string name="settings_check_updates_on_start_desc">Automatically look for new versions of Expressive Bypass</string>
+    <string name="update_dialog_title">New version available</string>
+    <string name="update_dialog_download">Download</string>
+    <string name="update_dialog_later">Later</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_no_updates">You are using the latest version</string>
+    <string name="update_error">Error checking for updates: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Support development</string>
+    <string name="support_dev_title">Support the developer</string>
+    <string name="support_dev_subtitle">Expressive Bypass is free, open-source, and ad-free. Support development with a small treat!</string>
+    <string name="support_treat_button">Treat the developer</string>
+    <string name="support_tier_label">Treat size for Tribute</string>
+    <string name="support_tier_energy">Energy</string>
+    <string name="support_tier_lunch">Lunch</string>
+    <string name="support_tier_fullhouse">Combo</string>
+    <string name="support_payment_boosty_desc">Cards (RU/Worldwide)</string>
+    <string name="support_payment_tribute_desc">Worldwide cards, crypto</string>
+    <string name="crypto_wallets">Crypto wallets (USDT)</string>
+    <string name="address_copied">Address copied to clipboard</string>
+    <string name="copy_address">Copy address</string>
 </resources>

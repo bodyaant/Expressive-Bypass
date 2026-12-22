@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- App Information -->
-    <string name="app_name">BypassYou</string>
     <string name="app_subtitle">Пропуск важных звонков в режиме «Не беспокоить»</string>
 
     <!-- Main Screen & Service Toggle -->
@@ -41,7 +40,7 @@
 
     <!-- DND Policy -->
     <string name="health_dnd_title">Режим «Не беспокоить»</string>
-    <string name="health_dnd_optimal">Управление громкостью беззвучного режима</string>
+    <string name="health_dnd_optimal">Разрешено — можно включать звук в беззвучном режиме</string>
     <string name="health_dnd_restricted">Рекомендуется для корректного звучания</string>
 
     <!-- Call Screening Service Item -->
@@ -68,8 +67,9 @@
     <string name="rules_card_title">Правила и расписание</string>
     <string name="rules_card_subtitle">Избранные контакты, нарастание звука и график работы</string>
     <string name="rules_starred_title">Контакты из «Избранного»</string>
-    <string name="rules_starred_desc_with_count">Пропускать звонки от %1$d контактов со звездочкой ⭐</string>
+    <string name="rules_starred_desc_with_count">Пропускать звонки от %1$d контактов со звёздочкой ⭐</string>
     <string name="rules_starred_desc">Пропускать звонки от контактов с отметкой «Избранное»</string>
+    <string name="rules_starred_desc_no_access">Разрешите доступ к контактам выше, чтобы включить</string>
     <string name="rules_ascending_title">Плавное нарастание громкости</string>
     <string name="rules_ascending_desc">Постепенное повышение громкости в течение %1$d сек.</string>
     <string name="rules_seconds_short">%1$dс</string>
@@ -107,10 +107,15 @@
     <string name="theme_light_desc">Всегда использовать светлое оформление</string>
     <string name="theme_dark_desc">Всегда использовать тёмное оформление</string>
 
+    <!-- Language Selector -->
+    <string name="settings_language">Язык</string>
+    <string name="language_dialog_title">Выберите язык</string>
+    <string name="language_system">Системный язык</string>
+
     <!-- VIP Contacts Section -->
     <string name="vip_section_title">Важные контакты</string>
     <string name="vip_empty_title">Список контактов пуст</string>
-    <string name="vip_empty_desc">Добавьте номера людей, чьи звонки должны звучать даже при включенном беззвучном режиме.</string>
+    <string name="vip_empty_desc">Добавьте номера людей, чьи звонки должны звучать даже при включённом беззвучном режиме.</string>
     <string name="vip_delete_cd">Удалить из списка</string>
 
     <!-- Add Contact Menu & BottomSheet -->
@@ -146,14 +151,21 @@
     <string name="day_sun">Вс</string>
 
     <!-- Foreground Notification -->
-    <string name="notification_title">BypassYou активен</string>
+    <string name="notification_title">Expressive Bypass активен</string>
     <string name="notification_desc">Вызовы от важных контактов воспроизводятся со звуком</string>
-    <string name="notification_channel_name">Фоновая служба BypassYou</string>
+    <string name="notification_channel_name">Фоновая служба Expressive Bypass</string>
     <string name="notification_channel_desc">Поддерживает работу службы для своевременного перехвата вызовов</string>
 
     <!-- Quick Settings Tile -->
     <string name="tile_subtitle_active">Активен (%1$d VIP)</string>
     <string name="tile_subtitle_inactive">Выключен</string>
+    <string name="qs_tile_title">Плитка быстрых настроек</string>
+    <string name="qs_tile_desc">Включайте и выключайте службу прямо из шторки</string>
+    <string name="qs_tile_added_desc">Добавлена в шторку быстрых настроек</string>
+    <string name="qs_tile_action_add">Добавить</string>
+    <string name="qs_tile_result_added">Плитка добавлена в быстрые настройки</string>
+    <string name="qs_tile_result_already_added">Плитка уже добавлена в шторку</string>
+    <string name="qs_tile_result_error">Не удалось добавить автоматически — добавьте плитку через редактирование шторки</string>
 
     <!-- Accessibility / Actions -->
     <string name="cd_open_menu">Открыть меню</string>
@@ -165,5 +177,51 @@
     <string name="who_can_reach_title">Кто может дозвониться</string>
     <string name="sound_and_rules_title">Звук и расписание</string>
     <string name="system_and_logs_title">Журнал и система</string>
-    <string name="aosp_footer_info">BypassYou автоматически повышает громкость рингтона при входящем вызове от выбранных контактов и возвращает исходный беззвучный режим или режим «Не беспокоить» сразу после завершения звонка.</string>
+    <string name="aosp_footer_info">Expressive Bypass автоматически повышает громкость рингтона при входящем вызове от выбранных контактов и возвращает исходный беззвучный режим или режим «Не беспокоить» сразу после завершения звонка.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">О приложении</string>
+    <string name="about_app_desc">Версия, разработчик и обновления</string>
+    <string name="about_update_badge">Обновление</string>
+    <string name="about_developer_role">Разработчик</string>
+    <string name="about_copy_version">Скопировать версию</string>
+    <string name="about_version_copied">Версия скопирована в буфер обмена</string>
+    <string name="copied_short">Скопировано</string>
+    <string name="about_section_project">Проект и обновления</string>
+    <string name="about_update_available">Доступна новая версия: %1$s</string>
+    <string name="about_report_bug">Сообщить об ошибке</string>
+    <string name="about_report_bug_desc">Создать issue или предложить идею на GitHub</string>
+    <string name="about_licenses">Открытые лицензии</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 и сторонние библиотеки</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass — свободное ПО с открытым исходным кодом. Вы можете свободно запускать, изучать, распространять и изменять его по лицензии GPLv3.</string>
+    <string name="about_license_view_full">Полный текст лицензии на GitHub</string>
+    <string name="about_libraries_title">Сторонние библиотеки</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Проверить обновления</string>
+    <string name="settings_check_updates_desc">Проверить наличие новых версий на GitHub</string>
+    <string name="settings_check_updates_on_start">Проверять обновления при запуске</string>
+    <string name="settings_check_updates_on_start_desc">Автоматически искать новые версии Expressive Bypass</string>
+    <string name="update_dialog_title">Доступно обновление</string>
+    <string name="update_dialog_download">Скачать</string>
+    <string name="update_dialog_later">Позже</string>
+    <string name="update_checking">Проверка обновлений…</string>
+    <string name="update_no_updates">У вас установлена последняя версия</string>
+    <string name="update_error">Ошибка проверки обновлений: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Поддержка разработки</string>
+    <string name="support_dev_title">Поддержать разработчика</string>
+    <string name="support_dev_subtitle">Expressive Bypass бесплатен, с открытым исходным кодом и без рекламы. Поддержите проект приятным угощением!</string>
+    <string name="support_treat_button">Угостить автора</string>
+    <string name="support_tier_label">Размер угощения для Tribute</string>
+    <string name="support_tier_energy">Энергетик</string>
+    <string name="support_tier_lunch">Обед</string>
+    <string name="support_tier_fullhouse">Комбо</string>
+    <string name="support_payment_boosty_desc">Карты РФ, зарубежные карты</string>
+    <string name="support_payment_tribute_desc">Зарубежные карты, крипта</string>
+    <string name="crypto_wallets">Криптокошельки (USDT)</string>
+    <string name="address_copied">Адрес скопирован в буфер обмена</string>
+    <string name="copy_address">Скопировать адрес</string>
 </resources>

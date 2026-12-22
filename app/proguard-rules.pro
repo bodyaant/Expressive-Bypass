@@ -1,7 +1,7 @@
 -keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
 -dontwarn androidx.**
 
--keep class com.example.bypassyou.data.model.** { *; }
--keep class com.example.bypassyou.data.repository.** { *; }
--keep class com.example.bypassyou.service.** { *; }
--keep class com.example.bypassyou.ui.** { *; }
+-keep class io.github.bodyaant.expressivebypass.data.model.** { *; }
+-keep class io.github.bodyaant.expressivebypass.data.repository.** { *; }
+-keep class io.github.bodyaant.expressivebypass.service.** { *; }
+-keep class io.github.bodyaant.expressivebypass.ui.** { *; }
