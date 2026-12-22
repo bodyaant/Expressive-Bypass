@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_subtitle">Пропуск важливих дзвінків у режимі «Не турбувати»</string>
+
+    <!-- Main Screen & Service Toggle -->
+    <string name="service_active_title">Служба активна</string>
+    <string name="service_paused_title">Служба вимкнена</string>
+    <string name="service_active_subtitle">Дзвінки від важливих контактів звучать навіть у беззвучному режимі</string>
+    <string name="service_paused_subtitle">Діють стандартні правила системи та режиму «Не турбувати»</string>
+
+    <!-- Settings Entry Card -->
+    <string name="settings_card_title">Параметри й дозволи</string>
+    <string name="settings_card_subtitle">Діагностика, гучність, розклад і тема</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">Параметри</string>
+
+    <!-- Permissions Alert Banner -->
+    <string name="permissions_required_title">Потрібні дозволи</string>
+    <string name="permissions_required_desc">Потрібен доступ до телефону та контактів для виявлення вхідних дзвінків і перевірки VIP-статусу.</string>
+    <string name="permissions_grant_btn">Надати доступ</string>
+
+    <!-- Call Screening Banner -->
+    <string name="call_screening_banner_title">Фільтрація викликів</string>
+    <string name="call_screening_banner_desc">Увімкніть для надійного перехоплення дзвінків, коли екран заблоковано.</string>
+    <string name="call_screening_set_btn">Увімкнути</string>
+
+    <!-- System Health & Diagnostics Card -->
+    <string name="health_card_title">Системні дозволи</string>
+    <string name="health_optimal">Усі необхідні дозволи надано</string>
+    <string name="health_needs_action">Потрібне додаткове налаштування</string>
+    <string name="health_badge_100">У нормі</string>
+    <string name="health_badge_attention">Увага</string>
+
+    <!-- Battery Optimization -->
+    <string name="health_battery_title">Робота у фоновому режимі</string>
+    <string name="health_battery_optimal">Без обмежень — система не переводитиме застосунок у режим сну</string>
+    <string name="health_battery_restricted">Через обмеження батареї дзвінки можуть затримуватися або не проходити</string>
+
+    <!-- DND Policy -->
+    <string name="health_dnd_title">Режим «Не турбувати»</string>
+    <string name="health_dnd_optimal">Надано — може вмикати мелодію в беззвучному режимі</string>
+    <string name="health_dnd_restricted">Потрібен дозвіл для звуку в беззвучному режимі</string>
+
+    <!-- Call Screening Service Item -->
+    <string name="health_screening_title">Служба фільтрації дзвінків</string>
+    <string name="health_screening_optimal">Активно — миттєве виявлення на Android 10+</string>
+    <string name="health_screening_restricted">Рекомендується для точного перехоплення</string>
+
+    <!-- Phone & Contacts Permission Item -->
+    <string name="health_permissions_title">Телефон і контакти</string>
+    <string name="health_permissions_optimal">Надано — можна визначати вхідні номери</string>
+    <string name="health_permissions_restricted">Потрібні дозволи для визначення номера й перевірки VIP-списку</string>
+
+    <!-- Health Action Buttons -->
+    <string name="health_action_allow">Дозволити</string>
+    <string name="health_action_configure">Налаштувати</string>
+    <string name="health_action_enable">Увімкнути</string>
+
+    <!-- Volume Card -->
+    <string name="volume_card_title">Гучність виклику</string>
+    <string name="volume_card_subtitle">Наскільки гучно звучатимуть VIP-дзвінки</string>
+    <string name="volume_test_sound_btn">Перевірити звук</string>
+
+    <!-- Rules and Schedule Card -->
+    <string name="rules_card_title">Правила й розклад</string>
+    <string name="rules_card_subtitle">Вибрані контакти, наростання звуку та графік роботи</string>
+    <string name="rules_starred_title">Контакти з «Вибраного»</string>
+    <string name="rules_starred_desc_with_count">Пропускати дзвінки від %1$d контактів із зірочкою ⭐</string>
+    <string name="rules_starred_desc">Пропускати дзвінки від будь-якого контакту з позначкою «Вибране»</string>
+    <string name="rules_starred_desc_no_access">Надайте доступ до контактів вище, щоб увімкнути</string>
+    <string name="rules_ascending_title">Плавне наростання гучності</string>
+    <string name="rules_ascending_desc">Починається тихо й зростає до заданої гучності за %1$d с</string>
+    <string name="rules_seconds_short">%1$dс</string>
+    <string name="rules_schedule_title">Розклад роботи</string>
+    <string name="rules_schedule_active_desc">Активно з %1$s до %2$s</string>
+    <string name="rules_schedule_always_desc">Працює цілодобово (24/7)</string>
+    <string name="rules_schedule_start_btn">З</string>
+    <string name="rules_schedule_end_btn">До</string>
+    <string name="rules_dialog_start_title">Час увімкнення</string>
+    <string name="rules_dialog_end_title">Час вимкнення</string>
+
+    <!-- Event Log Card -->
+    <string name="event_log_title">Журнал викликів</string>
+    <string name="event_log_empty_summary">Історія викликів порожня</string>
+    <string name="event_log_count_summary">%1$d останніх записів</string>
+    <string name="event_log_empty_desc">Тут відображатимуться зафіксовані вхідні дзвінки.</string>
+    <string name="event_log_clear_cd">Очистити журнал</string>
+    <string name="event_log_add_vip_cd">Додати до важливих</string>
+
+    <!-- Event Log Reasons -->
+    <string name="event_log_reason_disabled">Захист вимкнено</string>
+    <string name="event_log_reason_outside_schedule">Поза розкладом</string>
+    <string name="event_log_reason_regular_call">Звичайний виклик</string>
+    <string name="event_log_reason_vip_and_starred">VIP і Вибраний ⭐</string>
+    <string name="event_log_reason_vip">VIP-контакт</string>
+    <string name="event_log_reason_starred">Вибраний контакт ⭐</string>
+
+    <!-- Theme Selector Card -->
+    <string name="theme_card_title">Тема оформлення</string>
+    <string name="theme_card_subtitle">Оберіть бажаний вигляд</string>
+    <string name="theme_system">Система</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="theme_system_desc">Дотримуватися системної теми пристрою</string>
+    <string name="theme_light_desc">Завжди використовувати світлу тему</string>
+    <string name="theme_dark_desc">Завжди використовувати темну тему</string>
+
+    <!-- Language Selector -->
+    <string name="settings_language">Мова</string>
+    <string name="language_dialog_title">Виберіть мову</string>
+    <string name="language_system">Системна мова</string>
+
+    <!-- VIP Contacts Section -->
+    <string name="vip_section_title">VIP-контакти</string>
+    <string name="vip_empty_title">Список контактів порожній</string>
+    <string name="vip_empty_desc">Додайте важливі контакти, чиї дзвінки завжди мають звучати навіть у беззвучному режимі або в режимі «Не турбувати».</string>
+    <string name="vip_delete_cd">Видалити зі списку</string>
+
+    <!-- Add Contact Menu & BottomSheet -->
+    <string name="fab_add_vip">Додати VIP-контакт</string>
+    <string name="add_sheet_title">Додати VIP-контакт</string>
+    <string name="add_sheet_subtitle">Як ви хочете додати контакт?</string>
+    <string name="add_from_phonebook_title">Вибрати з контактів</string>
+    <string name="add_from_phonebook_subtitle">Виберіть контакт безпосередньо з адресної книги</string>
+    <string name="add_manually_title">Ввести вручну</string>
+    <string name="add_manually_subtitle">Укажіть ім\'я та номер телефону самостійно</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">Новий VIP-контакт</string>
+    <string name="manual_dialog_subtitle">Укажіть дані людини, чиї дзвінки мають звучати</string>
+    <string name="manual_name_label">Ім\'я</string>
+    <string name="manual_name_placeholder">напр., Мама, Робота, Лікар</string>
+    <string name="manual_phone_label">Номер телефону</string>
+    <string name="manual_phone_placeholder">+380 50 123 45 67</string>
+    <string name="manual_add_btn">Додати до списку</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">Готово</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_back">Назад</string>
+
+    <!-- Days of Week Short -->
+    <string name="day_mon">Пн</string>
+    <string name="day_tue">Вт</string>
+    <string name="day_wed">Ср</string>
+    <string name="day_thu">Чт</string>
+    <string name="day_fri">Пт</string>
+    <string name="day_sat">Сб</string>
+    <string name="day_sun">Нд</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_title">Expressive Bypass активний</string>
+    <string name="notification_desc">VIP-дзвінки звучатимуть у режимі «Не турбувати»</string>
+    <string name="notification_channel_name">Фонова служба захисту</string>
+    <string name="notification_channel_desc">Підтримує роботу служби для виявлення VIP-дзвінків</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_active">Активний (%1$d VIP)</string>
+    <string name="tile_subtitle_inactive">Вимкнено</string>
+    <string name="qs_tile_title">Плитка швидких налаштувань</string>
+    <string name="qs_tile_desc">Вмикайте та вимикайте службу прямо зі шторки</string>
+    <string name="qs_tile_added_desc">Додано до шторки швидких налаштувань</string>
+    <string name="qs_tile_action_add">Додати</string>
+    <string name="qs_tile_result_added">Плитку додано до швидких налаштувань</string>
+    <string name="qs_tile_result_already_added">Плитка вже додана до шторки</string>
+    <string name="qs_tile_result_error">Не вдалося додати автоматично — додайте плитку через редагування шторки</string>
+
+    <!-- Accessibility / Actions -->
+    <string name="cd_open_menu">Відкрити меню</string>
+    <string name="cd_close_menu">Закрити меню</string>
+    <string name="turn_on_format">Увімкнути: %1$s</string>
+    <string name="turn_off_format">Вимкнути: %1$s</string>
+
+    <!-- Canonical AOSP Subpage Sections & Footer -->
+    <string name="who_can_reach_title">Хто може додзвонитися</string>
+    <string name="sound_and_rules_title">Звук і розклад</string>
+    <string name="system_and_logs_title">Журнал і система</string>
+    <string name="aosp_footer_info">Expressive Bypass автоматично підвищує гучність мелодії дзвінка для дзвінків від вибраних контактів і повертає беззвучний режим або режим «Не турбувати» одразу після завершення дзвінка.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">Про застосунок</string>
+    <string name="about_app_desc">Версія, розробник та оновлення</string>
+    <string name="about_update_badge">Оновлення</string>
+    <string name="about_developer_role">Розробник</string>
+    <string name="about_copy_version">Скопіювати версію</string>
+    <string name="about_version_copied">Версію скопійовано до буфера обміну</string>
+    <string name="copied_short">Скопійовано</string>
+    <string name="about_section_project">Проєкт та оновлення</string>
+    <string name="about_update_available">Доступна нова версія: %1$s</string>
+    <string name="about_report_bug">Повідомити про помилку</string>
+    <string name="about_report_bug_desc">Повідомити про проблему або запропонувати функцію на GitHub</string>
+    <string name="about_licenses">Відкриті ліцензії</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 і сторонні бібліотеки</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass — вільне ПЗ з відкритим вихідним кодом. Ви можете вільно запускати, вивчати, поширювати та змінювати його за ліцензією GPLv3.</string>
+    <string name="about_license_view_full">Переглянути повну ліцензію на GitHub</string>
+    <string name="about_libraries_title">Сторонні бібліотеки</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Перевірити оновлення</string>
+    <string name="settings_check_updates_desc">Перевірити наявність новішої версії на GitHub</string>
+    <string name="settings_check_updates_on_start">Перевіряти оновлення під час запуску</string>
+    <string name="settings_check_updates_on_start_desc">Автоматично шукати нові версії Expressive Bypass</string>
+    <string name="update_dialog_title">Доступне оновлення</string>
+    <string name="update_dialog_download">Завантажити</string>
+    <string name="update_dialog_later">Пізніше</string>
+    <string name="update_checking">Перевірка оновлень…</string>
+    <string name="update_no_updates">У вас встановлено останню версію</string>
+    <string name="update_error">Помилка перевірки оновлень: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Підтримка розробки</string>
+    <string name="support_dev_title">Підтримати розробника</string>
+    <string name="support_dev_subtitle">Expressive Bypass безкоштовний, з відкритим кодом і без реклами. Підтримайте розробку приємним частуванням!</string>
+    <string name="support_treat_button">Пригостити автора</string>
+    <string name="support_tier_label">Розмір частування для Tribute</string>
+    <string name="support_tier_energy">Енергетик</string>
+    <string name="support_tier_lunch">Обід</string>
+    <string name="support_tier_fullhouse">Комбо</string>
+    <string name="support_payment_boosty_desc">Картки (РФ/Світ)</string>
+    <string name="support_payment_tribute_desc">Міжнародні картки, крипта</string>
+    <string name="crypto_wallets">Криптогаманці (USDT)</string>
+    <string name="address_copied">Адресу скопійовано до буфера обміну</string>
+    <string name="copy_address">Скопіювати адресу</string>
+</resources>

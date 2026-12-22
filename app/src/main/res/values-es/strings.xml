@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_subtitle">No pierdas llamadas importantes en modo No molestar</string>
+
+    <!-- Main Screen & Service Toggle -->
+    <string name="service_active_title">Excepción de silencio activada</string>
+    <string name="service_paused_title">Excepción de silencio desactivada</string>
+    <string name="service_active_subtitle">Las llamadas VIP sonarán alto incluso en modo silencio</string>
+    <string name="service_paused_subtitle">Se aplican las reglas normales del sistema y No molestar</string>
+
+    <!-- Settings Entry Card -->
+    <string name="settings_card_title">Ajustes y diagnóstico</string>
+    <string name="settings_card_subtitle">Permisos, volumen, horario y tema</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">Ajustes</string>
+
+    <!-- Permissions Alert Banner -->
+    <string name="permissions_required_title">Se necesitan permisos</string>
+    <string name="permissions_required_desc">Se requiere acceso al teléfono y a los contactos para detectar llamadas entrantes y comprobar el estado VIP.</string>
+    <string name="permissions_grant_btn">Conceder acceso</string>
+
+    <!-- Call Screening Banner -->
+    <string name="call_screening_banner_title">Filtro de llamadas</string>
+    <string name="call_screening_banner_desc">Activa el filtro de llamadas para detectar llamadas entrantes de forma fiable con la pantalla bloqueada.</string>
+    <string name="call_screening_set_btn">Activar</string>
+
+    <!-- System Health & Diagnostics Card -->
+    <string name="health_card_title">Permisos del sistema</string>
+    <string name="health_optimal">Todo configurado y funcionando correctamente</string>
+    <string name="health_needs_action">Configuración incompleta — toca abajo para corregirlo</string>
+    <string name="health_badge_100">Listo</string>
+    <string name="health_badge_attention">Acción necesaria</string>
+
+    <!-- Battery Optimization -->
+    <string name="health_battery_title">Actividad en segundo plano</string>
+    <string name="health_battery_optimal">Sin restricciones — el sistema no suspenderá la app</string>
+    <string name="health_battery_restricted">Las restricciones de batería pueden retrasar llamadas o hacer que se pierdan</string>
+
+    <!-- DND Policy -->
+    <string name="health_dnd_title">Omitir No molestar</string>
+    <string name="health_dnd_optimal">Concedido — puede hacer sonar el tono en silencio</string>
+    <string name="health_dnd_restricted">Permiso necesario para sonar mientras el teléfono está en silencio</string>
+
+    <!-- Call Screening Service Item -->
+    <string name="health_screening_title">Servicio de filtro de llamadas</string>
+    <string name="health_screening_optimal">Activo — detección instantánea en Android 10+</string>
+    <string name="health_screening_restricted">Muy recomendable para una detección instantánea</string>
+
+    <!-- Phone & Contacts Permission Item -->
+    <string name="health_permissions_title">Acceso a teléfono y contactos</string>
+    <string name="health_permissions_optimal">Concedido — puede identificar números entrantes</string>
+    <string name="health_permissions_restricted">Necesario para leer el identificador y comprobar tu lista VIP</string>
+
+    <!-- Health Action Buttons -->
+    <string name="health_action_allow">Permitir</string>
+    <string name="health_action_configure">Configurar</string>
+    <string name="health_action_enable">Activar</string>
+
+    <!-- Volume Card -->
+    <string name="volume_card_title">Volumen del tono</string>
+    <string name="volume_card_subtitle">Volumen al que sonarán las llamadas VIP</string>
+    <string name="volume_test_sound_btn">Probar sonido</string>
+
+    <!-- Rules and Schedule Card -->
+    <string name="rules_card_title">Reglas y horario</string>
+    <string name="rules_card_subtitle">Contactos favoritos, aumento gradual y horas activas</string>
+    <string name="rules_starred_title">Contactos favoritos</string>
+    <string name="rules_starred_desc_with_count">Sonar siempre para %1$d contactos favoritos de la agenda ⭐</string>
+    <string name="rules_starred_desc">Sonar para cualquier contacto marcado como favorito en tu agenda</string>
+    <string name="rules_starred_desc_no_access">Permite el acceso a contactos arriba para usar esto</string>
+    <string name="rules_ascending_title">Aumento gradual del volumen</string>
+    <string name="rules_ascending_desc">Empieza bajo y sube al volumen objetivo en %1$d s</string>
+    <string name="rules_seconds_short">%1$ds</string>
+    <string name="rules_schedule_title">Horario activo</string>
+    <string name="rules_schedule_active_desc">Solo activo entre las %1$s y las %2$s</string>
+    <string name="rules_schedule_always_desc">Activo 24/7 (todo el día)</string>
+    <string name="rules_schedule_start_btn">Inicio</string>
+    <string name="rules_schedule_end_btn">Fin</string>
+    <string name="rules_dialog_start_title">Hora de inicio</string>
+    <string name="rules_dialog_end_title">Hora de fin</string>
+
+    <!-- Event Log Card -->
+    <string name="event_log_title">Actividad de llamadas</string>
+    <string name="event_log_empty_summary">Aún no hay llamadas registradas</string>
+    <string name="event_log_count_summary">%1$d llamadas recientes</string>
+    <string name="event_log_empty_desc">Aquí aparecerán las llamadas entrantes y su estado.</string>
+    <string name="event_log_clear_cd">Borrar registro de actividad</string>
+    <string name="event_log_add_vip_cd">Añadir a la lista VIP</string>
+
+    <!-- Event Log Reasons -->
+    <string name="event_log_reason_disabled">Protección desactivada</string>
+    <string name="event_log_reason_outside_schedule">Fuera de horario</string>
+    <string name="event_log_reason_regular_call">Llamada normal</string>
+    <string name="event_log_reason_vip_and_starred">VIP y Favorito ⭐</string>
+    <string name="event_log_reason_vip">Contacto VIP</string>
+    <string name="event_log_reason_starred">Contacto favorito ⭐</string>
+
+    <!-- Theme Selector Card -->
+    <string name="theme_card_title">Tema de la app</string>
+    <string name="theme_card_subtitle">Elige tu apariencia preferida</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_system_desc">Seguir el tema del sistema</string>
+    <string name="theme_light_desc">Usar siempre apariencia clara</string>
+    <string name="theme_dark_desc">Usar siempre apariencia oscura</string>
+
+    <!-- Language Selector -->
+    <string name="settings_language">Idioma</string>
+    <string name="language_dialog_title">Seleccionar idioma</string>
+    <string name="language_system">Idioma del sistema</string>
+
+    <!-- VIP Contacts Section -->
+    <string name="vip_section_title">Contactos VIP</string>
+    <string name="vip_empty_title">Aún no hay contactos VIP</string>
+    <string name="vip_empty_desc">Añade contactos importantes cuyas llamadas deban sonar siempre, incluso en silencio o No molestar.</string>
+    <string name="vip_delete_cd">Quitar de la lista VIP</string>
+
+    <!-- Add Contact Menu & BottomSheet -->
+    <string name="fab_add_vip">Añadir contacto VIP</string>
+    <string name="add_sheet_title">Añadir contacto VIP</string>
+    <string name="add_sheet_subtitle">¿Cómo quieres añadir el contacto?</string>
+    <string name="add_from_phonebook_title">Elegir de contactos</string>
+    <string name="add_from_phonebook_subtitle">Selecciona un contacto directamente de tu agenda</string>
+    <string name="add_manually_title">Introducir manualmente</string>
+    <string name="add_manually_subtitle">Escribe tú mismo el nombre y el número</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">Nuevo contacto VIP</string>
+    <string name="manual_dialog_subtitle">Introduce los datos de la persona cuyas llamadas deben sonar</string>
+    <string name="manual_name_label">Nombre</string>
+    <string name="manual_name_placeholder">p. ej., Mamá, Trabajo, Médico</string>
+    <string name="manual_phone_label">Número de teléfono</string>
+    <string name="manual_phone_placeholder">+34 612 345 678</string>
+    <string name="manual_add_btn">Añadir a la lista</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">Hecho</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_back">Atrás</string>
+
+    <!-- Days of Week Short -->
+    <string name="day_mon">Lun</string>
+    <string name="day_tue">Mar</string>
+    <string name="day_wed">Mié</string>
+    <string name="day_thu">Jue</string>
+    <string name="day_fri">Vie</string>
+    <string name="day_sat">Sáb</string>
+    <string name="day_sun">Dom</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_title">Expressive Bypass está activo</string>
+    <string name="notification_desc">Las llamadas VIP sonarán en modo No molestar</string>
+    <string name="notification_channel_name">Servicio de protección en segundo plano</string>
+    <string name="notification_channel_desc">Mantiene el servicio activo para detectar llamadas VIP</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_active">Activo (%1$d VIP)</string>
+    <string name="tile_subtitle_inactive">Desactivado</string>
+    <string name="qs_tile_title">Ajuste rápido</string>
+    <string name="qs_tile_desc">Activa o desactiva el servicio desde el panel de notificaciones</string>
+    <string name="qs_tile_added_desc">Añadido a los ajustes rápidos</string>
+    <string name="qs_tile_action_add">Añadir</string>
+    <string name="qs_tile_result_added">Ajuste rápido añadido</string>
+    <string name="qs_tile_result_already_added">El ajuste rápido ya está añadido</string>
+    <string name="qs_tile_result_error">No se pudo añadir automáticamente — añádelo desde el editor de ajustes rápidos</string>
+
+    <!-- Accessibility / Actions -->
+    <string name="cd_open_menu">Abrir menú</string>
+    <string name="cd_close_menu">Cerrar menú</string>
+    <string name="turn_on_format">Activar %1$s</string>
+    <string name="turn_off_format">Desactivar %1$s</string>
+
+    <!-- Canonical AOSP Subpage Sections & Footer -->
+    <string name="who_can_reach_title">Quién puede localizarte</string>
+    <string name="sound_and_rules_title">Sonido y horario</string>
+    <string name="system_and_logs_title">Actividad y sistema</string>
+    <string name="aosp_footer_info">Expressive Bypass sube automáticamente el volumen del tono para las llamadas de los contactos seleccionados y restaura el modo Silencio o No molestar al terminar la llamada.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">Acerca de la app</string>
+    <string name="about_app_desc">Versión, desarrollador y actualizaciones</string>
+    <string name="about_update_badge">Actualización</string>
+    <string name="about_developer_role">Desarrollador</string>
+    <string name="about_copy_version">Copiar versión</string>
+    <string name="about_version_copied">Versión copiada al portapapeles</string>
+    <string name="copied_short">Copiado</string>
+    <string name="about_section_project">Proyecto y actualizaciones</string>
+    <string name="about_update_available">Nueva versión disponible: %1$s</string>
+    <string name="about_report_bug">Informar de un error</string>
+    <string name="about_report_bug_desc">Abre una incidencia o sugiere una función en GitHub</string>
+    <string name="about_licenses">Licencias de código abierto</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 y bibliotecas de terceros</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass es software libre y de código abierto con copyleft. Puedes ejecutarlo, estudiarlo, compartirlo y modificarlo bajo GPLv3.</string>
+    <string name="about_license_view_full">Ver licencia completa en GitHub</string>
+    <string name="about_libraries_title">Bibliotecas de terceros</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Buscar actualizaciones</string>
+    <string name="settings_check_updates_desc">Buscar una versión más reciente en GitHub</string>
+    <string name="settings_check_updates_on_start">Buscar actualizaciones al iniciar</string>
+    <string name="settings_check_updates_on_start_desc">Buscar automáticamente nuevas versiones de Expressive Bypass</string>
+    <string name="update_dialog_title">Nueva versión disponible</string>
+    <string name="update_dialog_download">Descargar</string>
+    <string name="update_dialog_later">Más tarde</string>
+    <string name="update_checking">Buscando actualizaciones…</string>
+    <string name="update_no_updates">Estás usando la última versión</string>
+    <string name="update_error">Error al buscar actualizaciones: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Apoyar el desarrollo</string>
+    <string name="support_dev_title">Apoyar al desarrollador</string>
+    <string name="support_dev_subtitle">Expressive Bypass es gratuito, de código abierto y sin anuncios. ¡Apoya el desarrollo con un pequeño detalle!</string>
+    <string name="support_treat_button">Invitar al desarrollador</string>
+    <string name="support_tier_label">Nivel para Tribute</string>
+    <string name="support_tier_energy">Energy</string>
+    <string name="support_tier_lunch">Almuerzo</string>
+    <string name="support_tier_fullhouse">Combo</string>
+    <string name="support_payment_boosty_desc">Tarjetas (RU/Mundial)</string>
+    <string name="support_payment_tribute_desc">Tarjetas mundiales, cripto</string>
+    <string name="crypto_wallets">Carteras cripto (USDT)</string>
+    <string name="address_copied">Dirección copiada al portapapeles</string>
+    <string name="copy_address">Copiar dirección</string>
+</resources>

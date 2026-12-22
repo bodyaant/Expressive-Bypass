@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_subtitle">Keine wichtigen Anrufe im Modus „Nicht stören“ verpassen</string>
+
+    <!-- Main Screen & Service Toggle -->
+    <string name="service_active_title">Lautlos-Ausnahme ist an</string>
+    <string name="service_paused_title">Lautlos-Ausnahme ist aus</string>
+    <string name="service_active_subtitle">VIP-Anrufe klingeln laut, selbst wenn der Lautlosmodus aktiv ist</string>
+    <string name="service_paused_subtitle">Es gelten die normalen System- und „Nicht stören“-Regeln</string>
+
+    <!-- Settings Entry Card -->
+    <string name="settings_card_title">Einstellungen &amp; Diagnose</string>
+    <string name="settings_card_subtitle">Berechtigungen, Lautstärke, Ruhezeiten und Design</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">Einstellungen</string>
+
+    <!-- Permissions Alert Banner -->
+    <string name="permissions_required_title">Berechtigungen erforderlich</string>
+    <string name="permissions_required_desc">Zugriff auf Telefon und Kontakte ist erforderlich, um eingehende Anrufe zu erkennen und den VIP-Status zu prüfen.</string>
+    <string name="permissions_grant_btn">Zugriff erlauben</string>
+
+    <!-- Call Screening Banner -->
+    <string name="call_screening_banner_title">Anruffilterung</string>
+    <string name="call_screening_banner_desc">Aktiviere die Anruffilterung, um eingehende Anrufe bei gesperrtem Bildschirm zuverlässig zu erkennen.</string>
+    <string name="call_screening_set_btn">Einschalten</string>
+
+    <!-- System Health & Diagnostics Card -->
+    <string name="health_card_title">Systemberechtigungen</string>
+    <string name="health_optimal">Alles eingerichtet und funktionsbereit</string>
+    <string name="health_needs_action">Einrichtung unvollständig — tippe unten zum Beheben</string>
+    <string name="health_badge_100">In Ordnung</string>
+    <string name="health_badge_attention">Aktion nötig</string>
+
+    <!-- Battery Optimization -->
+    <string name="health_battery_title">Hintergrundaktivität</string>
+    <string name="health_battery_optimal">Uneingeschränkt — System schaltet die App nicht in den Ruhemodus</string>
+    <string name="health_battery_restricted">Akkubeschränkungen können Anrufe verzögern oder blockieren</string>
+
+    <!-- DND Policy -->
+    <string name="health_dnd_title">„Nicht stören“ umgehen</string>
+    <string name="health_dnd_optimal">Erlaubt — Klingelton kann im Lautlosmodus abgespielt werden</string>
+    <string name="health_dnd_restricted">Berechtigung erforderlich, um im Lautlosmodus zu klingeln</string>
+
+    <!-- Call Screening Service Item -->
+    <string name="health_screening_title">Anruffilterdienst</string>
+    <string name="health_screening_optimal">Aktiv — sofortige Anruferkennung unter Android 10+</string>
+    <string name="health_screening_restricted">Dringend empfohlen für sofortige Anruferkennung</string>
+
+    <!-- Phone & Contacts Permission Item -->
+    <string name="health_permissions_title">Telefon- &amp; Kontaktzugriff</string>
+    <string name="health_permissions_optimal">Erlaubt — eingehende Rufnummern können erkannt werden</string>
+    <string name="health_permissions_restricted">Erforderlich zum Lesen der Anrufer-ID und Prüfen der VIP-Liste</string>
+
+    <!-- Health Action Buttons -->
+    <string name="health_action_allow">Erlauben</string>
+    <string name="health_action_configure">Einrichten</string>
+    <string name="health_action_enable">Aktivieren</string>
+
+    <!-- Volume Card -->
+    <string name="volume_card_title">Klingeltonlautstärke</string>
+    <string name="volume_card_subtitle">Wie laut VIP-Anrufe im Lautlosmodus klingeln</string>
+    <string name="volume_test_sound_btn">Ton testen</string>
+
+    <!-- Rules and Schedule Card -->
+    <string name="rules_card_title">Regeln &amp; Zeitplan</string>
+    <string name="rules_card_subtitle">Favoriten, sanfter Lautstärkeanstieg und aktive Zeiten</string>
+    <string name="rules_starred_title">Favorisierte Kontakte</string>
+    <string name="rules_starred_desc_with_count">Immer für %1$d favorisierte Kontakte aus dem Telefonbuch klingeln ⭐</string>
+    <string name="rules_starred_desc">Für jeden im Telefonbuch als Favorit markierten Kontakt klingeln</string>
+    <string name="rules_starred_desc_no_access">Erlaube oben den Kontaktzugriff, um dies zu nutzen</string>
+    <string name="rules_ascending_title">Sanfter Lautstärkeanstieg</string>
+    <string name="rules_ascending_desc">Startet leise und steigt über %1$d Sek. auf die Ziellautstärke</string>
+    <string name="rules_seconds_short">%1$ds</string>
+    <string name="rules_schedule_title">Aktiver Zeitplan</string>
+    <string name="rules_schedule_active_desc">Nur aktiv zwischen %1$s und %2$s</string>
+    <string name="rules_schedule_always_desc">Rund um die Uhr aktiv (24/7)</string>
+    <string name="rules_schedule_start_btn">Start</string>
+    <string name="rules_schedule_end_btn">Ende</string>
+    <string name="rules_dialog_start_title">Startzeit</string>
+    <string name="rules_dialog_end_title">Endzeit</string>
+
+    <!-- Event Log Card -->
+    <string name="event_log_title">Anrufaktivität</string>
+    <string name="event_log_empty_summary">Noch keine eingehenden Anrufe protokolliert</string>
+    <string name="event_log_count_summary">%1$d letzte Anrufe</string>
+    <string name="event_log_empty_desc">Eingehende Anrufe und ihr Status erscheinen hier.</string>
+    <string name="event_log_clear_cd">Aktivitätsprotokoll leeren</string>
+    <string name="event_log_add_vip_cd">Zur VIP-Liste hinzufügen</string>
+
+    <!-- Event Log Reasons -->
+    <string name="event_log_reason_disabled">Schutz aus</string>
+    <string name="event_log_reason_outside_schedule">Außerhalb des Zeitplans</string>
+    <string name="event_log_reason_regular_call">Normaler Anruf</string>
+    <string name="event_log_reason_vip_and_starred">VIP &amp; Favorit ⭐</string>
+    <string name="event_log_reason_vip">VIP-Kontakt</string>
+    <string name="event_log_reason_starred">Favorisierter Kontakt ⭐</string>
+
+    <!-- Theme Selector Card -->
+    <string name="theme_card_title">App-Design</string>
+    <string name="theme_card_subtitle">Wähle dein bevorzugtes Erscheinungsbild</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_system_desc">Systemdesign des Geräts verwenden</string>
+    <string name="theme_light_desc">Immer helles Erscheinungsbild verwenden</string>
+    <string name="theme_dark_desc">Immer dunkles Erscheinungsbild verwenden</string>
+
+    <!-- Language Selector -->
+    <string name="settings_language">Sprache</string>
+    <string name="language_dialog_title">Sprache auswählen</string>
+    <string name="language_system">Systemsprache</string>
+
+    <!-- VIP Contacts Section -->
+    <string name="vip_section_title">VIP-Kontakte</string>
+    <string name="vip_empty_title">Noch keine VIP-Kontakte</string>
+    <string name="vip_empty_desc">Füge wichtige Kontakte hinzu, deren Anrufe immer durchklingeln sollen, selbst im Lautlosmodus oder bei „Nicht stören“.</string>
+    <string name="vip_delete_cd">Aus der VIP-Liste entfernen</string>
+
+    <!-- Add Contact Menu & BottomSheet -->
+    <string name="fab_add_vip">VIP-Kontakt hinzufügen</string>
+    <string name="add_sheet_title">VIP-Kontakt hinzufügen</string>
+    <string name="add_sheet_subtitle">Wie möchtest du den Kontakt hinzufügen?</string>
+    <string name="add_from_phonebook_title">Aus Kontakten wählen</string>
+    <string name="add_from_phonebook_subtitle">Wähle einen Kontakt direkt aus deinem Adressbuch</string>
+    <string name="add_manually_title">Manuell eingeben</string>
+    <string name="add_manually_subtitle">Name und Telefonnummer selbst eingeben</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">Neuer VIP-Kontakt</string>
+    <string name="manual_dialog_subtitle">Gib die Daten der Person ein, deren Anrufe durchklingeln sollen</string>
+    <string name="manual_name_label">Name</string>
+    <string name="manual_name_placeholder">z. B. Mama, Arbeit, Arzt</string>
+    <string name="manual_phone_label">Telefonnummer</string>
+    <string name="manual_phone_placeholder">+49 170 123 4567</string>
+    <string name="manual_add_btn">Zur Liste hinzufügen</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">Fertig</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_back">Zurück</string>
+
+    <!-- Days of Week Short -->
+    <string name="day_mon">Mo</string>
+    <string name="day_tue">Di</string>
+    <string name="day_wed">Mi</string>
+    <string name="day_thu">Do</string>
+    <string name="day_fri">Fr</string>
+    <string name="day_sat">Sa</string>
+    <string name="day_sun">So</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_title">Expressive Bypass ist aktiv</string>
+    <string name="notification_desc">VIP-Anrufe klingeln trotz „Nicht stören“</string>
+    <string name="notification_channel_name">Hintergrund-Schutzdienst</string>
+    <string name="notification_channel_desc">Hält den Dienst im Hintergrund aktiv, um VIP-Anrufe zu erkennen</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_active">Aktiv (%1$d VIP)</string>
+    <string name="tile_subtitle_inactive">Aus</string>
+    <string name="qs_tile_title">Schnelleinstellungen-Kachel</string>
+    <string name="qs_tile_desc">Anrufdurchlass direkt über die Benachrichtigungsleiste umschalten</string>
+    <string name="qs_tile_added_desc">Zu den Schnelleinstellungen hinzugefügt</string>
+    <string name="qs_tile_action_add">Hinzufügen</string>
+    <string name="qs_tile_result_added">Kachel zu den Schnelleinstellungen hinzugefügt</string>
+    <string name="qs_tile_result_already_added">Kachel ist bereits in den Schnelleinstellungen</string>
+    <string name="qs_tile_result_error">Automatisches Hinzufügen fehlgeschlagen — füge die Kachel über den Schnelleinstellungen-Editor hinzu</string>
+
+    <!-- Accessibility / Actions -->
+    <string name="cd_open_menu">Menü öffnen</string>
+    <string name="cd_close_menu">Menü schließen</string>
+    <string name="turn_on_format">%1$s einschalten</string>
+    <string name="turn_off_format">%1$s ausschalten</string>
+
+    <!-- Canonical AOSP Subpage Sections & Footer -->
+    <string name="who_can_reach_title">Wer dich erreichen kann</string>
+    <string name="sound_and_rules_title">Ton &amp; Zeitplan</string>
+    <string name="system_and_logs_title">Aktivität &amp; System</string>
+    <string name="aosp_footer_info">Expressive Bypass erhöht bei eingehenden Anrufen ausgewählter Kontakte automatisch die Klingeltonlautstärke und stellt den Lautlos- oder „Nicht stören“-Modus direkt nach dem Anruf wieder her.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">Über die App</string>
+    <string name="about_app_desc">Version, Entwickler und Updates</string>
+    <string name="about_update_badge">Update</string>
+    <string name="about_developer_role">Entwickler</string>
+    <string name="about_copy_version">Version kopieren</string>
+    <string name="about_version_copied">Versionsinfo in Zwischenablage kopiert</string>
+    <string name="copied_short">Kopiert</string>
+    <string name="about_section_project">Projekt &amp; Updates</string>
+    <string name="about_update_available">Neue Version verfügbar: %1$s</string>
+    <string name="about_report_bug">Fehler melden</string>
+    <string name="about_report_bug_desc">Problem melden oder Funktion auf GitHub vorschlagen</string>
+    <string name="about_licenses">Open-Source-Lizenzen</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 und Drittanbieter-Bibliotheken</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass ist freie Open-Source-Software (Copyleft). Du darfst sie unter GPLv3 ausführen, studieren, teilen und verändern.</string>
+    <string name="about_license_view_full">Vollständige Lizenz auf GitHub ansehen</string>
+    <string name="about_libraries_title">Drittanbieter-Bibliotheken</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Nach Updates suchen</string>
+    <string name="settings_check_updates_desc">Auf GitHub nach einer neueren Version suchen</string>
+    <string name="settings_check_updates_on_start">Beim Start nach Updates suchen</string>
+    <string name="settings_check_updates_on_start_desc">Automatisch nach neuen Versionen von Expressive Bypass suchen</string>
+    <string name="update_dialog_title">Neue Version verfügbar</string>
+    <string name="update_dialog_download">Herunterladen</string>
+    <string name="update_dialog_later">Später</string>
+    <string name="update_checking">Suche nach Updates…</string>
+    <string name="update_no_updates">Du nutzt bereits die neueste Version</string>
+    <string name="update_error">Fehler bei der Update-Suche: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Entwicklung unterstützen</string>
+    <string name="support_dev_title">Entwickler unterstützen</string>
+    <string name="support_dev_subtitle">Expressive Bypass ist kostenlos, Open Source und werbefrei. Unterstütze die Entwicklung mit einer kleinen Aufmerksamkeit!</string>
+    <string name="support_treat_button">Entwickler einladen</string>
+    <string name="support_tier_label">Stufe für Tribute</string>
+    <string name="support_tier_energy">Energy</string>
+    <string name="support_tier_lunch">Lunch</string>
+    <string name="support_tier_fullhouse">Kombo</string>
+    <string name="support_payment_boosty_desc">Karten (RU/weltweit)</string>
+    <string name="support_payment_tribute_desc">Weltweite Karten, Krypto</string>
+    <string name="crypto_wallets">Krypto-Wallets (USDT)</string>
+    <string name="address_copied">Adresse in Zwischenablage kopiert</string>
+    <string name="copy_address">Adresse kopieren</string>
+</resources>

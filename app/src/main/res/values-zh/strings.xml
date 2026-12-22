@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_subtitle">在勿扰模式下不错过重要来电</string>
+
+    <!-- Main Screen & Service Toggle -->
+    <string name="service_active_title">静音例外已开启</string>
+    <string name="service_paused_title">静音例外已关闭</string>
+    <string name="service_active_subtitle">即使处于静音模式，VIP 来电也会大声响铃</string>
+    <string name="service_paused_subtitle">应用常规系统声音和勿扰模式规则</string>
+
+    <!-- Settings Entry Card -->
+    <string name="settings_card_title">设置与诊断</string>
+    <string name="settings_card_subtitle">权限、音量、免打扰时段和主题</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">设置</string>
+
+    <!-- Permissions Alert Banner -->
+    <string name="permissions_required_title">需要权限</string>
+    <string name="permissions_required_desc">需要电话和通讯录权限以检测来电并检查 VIP 状态。</string>
+    <string name="permissions_grant_btn">授予权限</string>
+
+    <!-- Call Screening Banner -->
+    <string name="call_screening_banner_title">来电筛选</string>
+    <string name="call_screening_banner_desc">开启来电筛选，以便在锁屏状态下可靠捕获来电。</string>
+    <string name="call_screening_set_btn">开启</string>
+
+    <!-- System Health & Diagnostics Card -->
+    <string name="health_card_title">系统权限</string>
+    <string name="health_optimal">已全部配置并正常运行</string>
+    <string name="health_needs_action">配置未完成 — 点击下方修复</string>
+    <string name="health_badge_100">正常</string>
+    <string name="health_badge_attention">需要操作</string>
+
+    <!-- Battery Optimization -->
+    <string name="health_battery_title">后台活动</string>
+    <string name="health_battery_optimal">无限制 — 系统不会休眠此应用</string>
+    <string name="health_battery_restricted">电池限制可能会导致来电延迟或漏接</string>
+
+    <!-- DND Policy -->
+    <string name="health_dnd_title">绕过勿扰模式</string>
+    <string name="health_dnd_optimal">已授权 — 可在静音模式下播放铃声</string>
+    <string name="health_dnd_restricted">需要权限才能在静音时响铃</string>
+
+    <!-- Call Screening Service Item -->
+    <string name="health_screening_title">来电筛选服务</string>
+    <string name="health_screening_optimal">已启用 — 在 Android 10+ 上即时检测来电</string>
+    <string name="health_screening_restricted">强烈推荐用于即时来电检测</string>
+
+    <!-- Phone & Contacts Permission Item -->
+    <string name="health_permissions_title">电话和通讯录权限</string>
+    <string name="health_permissions_optimal">已授权 — 可识别来电号码</string>
+    <string name="health_permissions_restricted">用于识别来电号码并检查 VIP 列表</string>
+
+    <!-- Health Action Buttons -->
+    <string name="health_action_allow">允许</string>
+    <string name="health_action_configure">设置</string>
+    <string name="health_action_enable">启用</string>
+
+    <!-- Volume Card -->
+    <string name="volume_card_title">铃声音量</string>
+    <string name="volume_card_subtitle">VIP 来电响铃时的音量</string>
+    <string name="volume_test_sound_btn">测试声音</string>
+
+    <!-- Rules and Schedule Card -->
+    <string name="rules_card_title">规则与日程</string>
+    <string name="rules_card_subtitle">星标联系人、渐强音量和生效时段</string>
+    <string name="rules_starred_title">星标联系人</string>
+    <string name="rules_starred_desc_with_count">始终为通讯录中的 %1$d 位星标联系人响铃 ⭐</string>
+    <string name="rules_starred_desc">为通讯录中已加星标的联系人响铃</string>
+    <string name="rules_starred_desc_no_access">请在上方允许通讯录权限以使用此功能</string>
+    <string name="rules_ascending_title">音量渐强</string>
+    <string name="rules_ascending_desc">从低音量开始，在 %1$d 秒内升至目标音量</string>
+    <string name="rules_seconds_short">%1$d秒</string>
+    <string name="rules_schedule_title">生效时段</string>
+    <string name="rules_schedule_active_desc">仅在 %1$s 至 %2$s 之间生效</string>
+    <string name="rules_schedule_always_desc">全天候生效（24/7）</string>
+    <string name="rules_schedule_start_btn">开始</string>
+    <string name="rules_schedule_end_btn">结束</string>
+    <string name="rules_dialog_start_title">开始时间</string>
+    <string name="rules_dialog_end_title">结束时间</string>
+
+    <!-- Event Log Card -->
+    <string name="event_log_title">来电记录</string>
+    <string name="event_log_empty_summary">暂无来电记录</string>
+    <string name="event_log_count_summary">最近 %1$d 通来电</string>
+    <string name="event_log_empty_desc">来电及其处理状态将显示在这里。</string>
+    <string name="event_log_clear_cd">清除活动记录</string>
+    <string name="event_log_add_vip_cd">添加到 VIP 列表</string>
+
+    <!-- Event Log Reasons -->
+    <string name="event_log_reason_disabled">保护已关闭</string>
+    <string name="event_log_reason_outside_schedule">不在生效时段内</string>
+    <string name="event_log_reason_regular_call">普通来电</string>
+    <string name="event_log_reason_vip_and_starred">VIP 与星标 ⭐</string>
+    <string name="event_log_reason_vip">VIP 联系人</string>
+    <string name="event_log_reason_starred">星标联系人 ⭐</string>
+
+    <!-- Theme Selector Card -->
+    <string name="theme_card_title">应用主题</string>
+    <string name="theme_card_subtitle">选择您偏好的外观</string>
+    <string name="theme_system">系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system_desc">跟随设备系统主题</string>
+    <string name="theme_light_desc">始终使用浅色外观</string>
+    <string name="theme_dark_desc">始终使用深色外观</string>
+
+    <!-- Language Selector -->
+    <string name="settings_language">语言</string>
+    <string name="language_dialog_title">选择语言</string>
+    <string name="language_system">系统语言</string>
+
+    <!-- VIP Contacts Section -->
+    <string name="vip_section_title">VIP 联系人</string>
+    <string name="vip_empty_title">暂无 VIP 联系人</string>
+    <string name="vip_empty_desc">添加重要联系人，即使手机处于静音或勿扰模式，他们的来电也会始终响铃。</string>
+    <string name="vip_delete_cd">从 VIP 列表中移除</string>
+
+    <!-- Add Contact Menu & BottomSheet -->
+    <string name="fab_add_vip">添加 VIP 联系人</string>
+    <string name="add_sheet_title">添加 VIP 联系人</string>
+    <string name="add_sheet_subtitle">您想如何添加联系人？</string>
+    <string name="add_from_phonebook_title">从通讯录选择</string>
+    <string name="add_from_phonebook_subtitle">直接从通讯录中选择联系人</string>
+    <string name="add_manually_title">手动输入</string>
+    <string name="add_manually_subtitle">自行输入姓名和电话号码</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">新建 VIP 联系人</string>
+    <string name="manual_dialog_subtitle">输入需要始终响铃的联系人信息</string>
+    <string name="manual_name_label">姓名</string>
+    <string name="manual_name_placeholder">例如：妈妈、工作、医生</string>
+    <string name="manual_phone_label">电话号码</string>
+    <string name="manual_phone_placeholder">+86 138 0013 8000</string>
+    <string name="manual_add_btn">添加到列表</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">完成</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_back">返回</string>
+
+    <!-- Days of Week Short -->
+    <string name="day_mon">周一</string>
+    <string name="day_tue">周二</string>
+    <string name="day_wed">周三</string>
+    <string name="day_thu">周四</string>
+    <string name="day_fri">周五</string>
+    <string name="day_sat">周六</string>
+    <string name="day_sun">周日</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_title">Expressive Bypass 正在运行</string>
+    <string name="notification_desc">VIP 来电将穿透勿扰模式响铃</string>
+    <string name="notification_channel_name">后台保护服务</string>
+    <string name="notification_channel_desc">保持服务在后台运行以检测 VIP 来电</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_active">已开启（%1$d VIP）</string>
+    <string name="tile_subtitle_inactive">已关闭</string>
+    <string name="qs_tile_title">快捷设置磁贴</string>
+    <string name="qs_tile_desc">直接从下拉通知栏快速开关来电放行服务</string>
+    <string name="qs_tile_added_desc">已添加到快捷设置</string>
+    <string name="qs_tile_action_add">添加</string>
+    <string name="qs_tile_result_added">已添加快捷设置磁贴</string>
+    <string name="qs_tile_result_already_added">磁贴已在快捷设置中</string>
+    <string name="qs_tile_result_error">无法自动添加 — 请通过快捷设置编辑界面手动添加</string>
+
+    <!-- Accessibility / Actions -->
+    <string name="cd_open_menu">打开菜单</string>
+    <string name="cd_close_menu">关闭菜单</string>
+    <string name="turn_on_format">开启 %1$s</string>
+    <string name="turn_off_format">关闭 %1$s</string>
+
+    <!-- Canonical AOSP Subpage Sections & Footer -->
+    <string name="who_can_reach_title">谁可以联系到您</string>
+    <string name="sound_and_rules_title">声音与日程</string>
+    <string name="system_and_logs_title">活动与系统</string>
+    <string name="aosp_footer_info">Expressive Bypass 会在选定联系人来电时自动提高铃声音量，并在通话结束后立即恢复静音或勿扰模式。</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">关于应用</string>
+    <string name="about_app_desc">版本、开发者和更新</string>
+    <string name="about_update_badge">更新</string>
+    <string name="about_developer_role">开发者</string>
+    <string name="about_copy_version">复制版本</string>
+    <string name="about_version_copied">版本信息已复制到剪贴板</string>
+    <string name="copied_short">已复制</string>
+    <string name="about_section_project">项目与更新</string>
+    <string name="about_update_available">有新版本可用：%1$s</string>
+    <string name="about_report_bug">报告问题</string>
+    <string name="about_report_bug_desc">在 GitHub 上提交问题或建议功能</string>
+    <string name="about_licenses">开源许可</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 及第三方库</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass 是遵循 GPLv3 的自由开源软件。您可以自由运行、学习、分享和修改它。</string>
+    <string name="about_license_view_full">在 GitHub 上查看完整许可证</string>
+    <string name="about_libraries_title">第三方库</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">检查更新</string>
+    <string name="settings_check_updates_desc">在 GitHub 上检查是否有更新版本</string>
+    <string name="settings_check_updates_on_start">启动时检查更新</string>
+    <string name="settings_check_updates_on_start_desc">自动查找 Expressive Bypass 的新版本</string>
+    <string name="update_dialog_title">有新版本可用</string>
+    <string name="update_dialog_download">下载</string>
+    <string name="update_dialog_later">稍后</string>
+    <string name="update_checking">正在检查更新…</string>
+    <string name="update_no_updates">您正在使用最新版本</string>
+    <string name="update_error">检查更新出错：%1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">支持开发</string>
+    <string name="support_dev_title">支持开发者</string>
+    <string name="support_dev_subtitle">Expressive Bypass 免费、开源且无广告。请开发者喝杯饮料以支持项目开发！</string>
+    <string name="support_treat_button">请开发者喝一杯</string>
+    <string name="support_tier_label">Tribute 打赏档位</string>
+    <string name="support_tier_energy">能量饮料</string>
+    <string name="support_tier_lunch">午餐</string>
+    <string name="support_tier_fullhouse">套餐</string>
+    <string name="support_payment_boosty_desc">银行卡（俄区/全球）</string>
+    <string name="support_payment_tribute_desc">国际银行卡、加密货币</string>
+    <string name="crypto_wallets">加密钱包（USDT）</string>
+    <string name="address_copied">地址已复制到剪贴板</string>
+    <string name="copy_address">复制地址</string>
+</resources>

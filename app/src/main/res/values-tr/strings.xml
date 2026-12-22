@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_subtitle">Rahatsız Etmeyin modunda önemli aramaları kaçırmayın</string>
+
+    <!-- Main Screen & Service Toggle -->
+    <string name="service_active_title">Sessiz modu aşma açık</string>
+    <string name="service_paused_title">Sessiz modu aşma kapalı</string>
+    <string name="service_active_subtitle">VIP aramalar sessiz modda bile yüksek sesle çalar</string>
+    <string name="service_paused_subtitle">Normal sistem sesi ve Rahatsız Etmeyin kuralları geçerlidir</string>
+
+    <!-- Settings Entry Card -->
+    <string name="settings_card_title">Ayarlar ve tanılama</string>
+    <string name="settings_card_subtitle">İzinler, ses seviyesi, sessiz saatler ve tema</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">Ayarlar</string>
+
+    <!-- Permissions Alert Banner -->
+    <string name="permissions_required_title">İzinler gerekli</string>
+    <string name="permissions_required_desc">Gelen aramaları algılamak ve VIP durumunu kontrol etmek için telefon ve kişi erişimi gereklidir.</string>
+    <string name="permissions_grant_btn">Erişim ver</string>
+
+    <!-- Call Screening Banner -->
+    <string name="call_screening_banner_title">Arama filtreleme</string>
+    <string name="call_screening_banner_desc">Ekran kilitliyken gelen aramaları güvenilir şekilde yakalamak için arama filtrelemeyi açın.</string>
+    <string name="call_screening_set_btn">Aç</string>
+
+    <!-- System Health & Diagnostics Card -->
+    <string name="health_card_title">Sistem izinleri</string>
+    <string name="health_optimal">Her şey ayarlandı ve düzgün çalışıyor</string>
+    <string name="health_needs_action">Kurulum eksik — düzeltmek için aşağıya dokunun</string>
+    <string name="health_badge_100">Hazır</string>
+    <string name="health_badge_attention">İşlem gerekli</string>
+
+    <!-- Battery Optimization -->
+    <string name="health_battery_title">Arka plan etkinliği</string>
+    <string name="health_battery_optimal">Kısıtlamasız — sistem uygulamayı uyutmaz</string>
+    <string name="health_battery_restricted">Pil kısıtlamaları aramaların gecikmesine veya kaçırılmasına yol açabilir</string>
+
+    <!-- DND Policy -->
+    <string name="health_dnd_title">Rahatsız Etmeyin modunu aşma</string>
+    <string name="health_dnd_optimal">Verildi — sessiz modda zil sesi çalabilir</string>
+    <string name="health_dnd_restricted">Telefon sessizdeyken çalmak için izin gerekli</string>
+
+    <!-- Call Screening Service Item -->
+    <string name="health_screening_title">Arama filtreleme hizmeti</string>
+    <string name="health_screening_optimal">Etkin — Android 10+ cihazlarda anında algılama</string>
+    <string name="health_screening_restricted">Anında arama algılama için kesinlikle önerilir</string>
+
+    <!-- Phone & Contacts Permission Item -->
+    <string name="health_permissions_title">Telefon ve kişi erişimi</string>
+    <string name="health_permissions_optimal">Verildi — gelen numaralar tanımlanabilir</string>
+    <string name="health_permissions_restricted">Arayan kimliğini okumak ve VIP listenizi kontrol etmek için gerekli</string>
+
+    <!-- Health Action Buttons -->
+    <string name="health_action_allow">İzin ver</string>
+    <string name="health_action_configure">Ayarla</string>
+    <string name="health_action_enable">Etkinleştir</string>
+
+    <!-- Volume Card -->
+    <string name="volume_card_title">Zil sesi seviyesi</string>
+    <string name="volume_card_subtitle">VIP aramalar için zil sesi yüksekliği</string>
+    <string name="volume_test_sound_btn">Sesi test et</string>
+
+    <!-- Rules and Schedule Card -->
+    <string name="rules_card_title">Kurallar ve zamanlama</string>
+    <string name="rules_card_subtitle">Yıldızlı kişiler, kademeli ses artışı ve etkin saatler</string>
+    <string name="rules_starred_title">Yıldızlı kişiler</string>
+    <string name="rules_starred_desc_with_count">Rehberdeki %1$d yıldızlı kişi aradığında her zaman çalsın ⭐</string>
+    <string name="rules_starred_desc">Rehberinizde favori olarak işaretli kişiler aradığında çalsın</string>
+    <string name="rules_starred_desc_no_access">Bunu kullanmak için yukarıdan kişi erişimine izin verin</string>
+    <string name="rules_ascending_title">Yumuşak ses artışı</string>
+    <string name="rules_ascending_desc">Kısık başlar ve %1$d sn içinde hedef seviyeye ulaşır</string>
+    <string name="rules_seconds_short">%1$dsn</string>
+    <string name="rules_schedule_title">Etkin zamanlama</string>
+    <string name="rules_schedule_active_desc">Yalnızca %1$s ile %2$s arasında etkin</string>
+    <string name="rules_schedule_always_desc">7/24 etkin (kesintisiz)</string>
+    <string name="rules_schedule_start_btn">Başlangıç</string>
+    <string name="rules_schedule_end_btn">Bitiş</string>
+    <string name="rules_dialog_start_title">Başlangıç saati</string>
+    <string name="rules_dialog_end_title">Bitiş saati</string>
+
+    <!-- Event Log Card -->
+    <string name="event_log_title">Arama etkinliği</string>
+    <string name="event_log_empty_summary">Henüz gelen arama kaydedilmedi</string>
+    <string name="event_log_count_summary">%1$d son arama</string>
+    <string name="event_log_empty_desc">Gelen aramalar ve durumları burada görünecek.</string>
+    <string name="event_log_clear_cd">Etkinlik günlüğünü temizle</string>
+    <string name="event_log_add_vip_cd">VIP listesine ekle</string>
+
+    <!-- Event Log Reasons -->
+    <string name="event_log_reason_disabled">Koruma kapalı</string>
+    <string name="event_log_reason_outside_schedule">Zamanlama dışı</string>
+    <string name="event_log_reason_regular_call">Standart arama</string>
+    <string name="event_log_reason_vip_and_starred">VIP ve Yıldızlı ⭐</string>
+    <string name="event_log_reason_vip">VIP kişi</string>
+    <string name="event_log_reason_starred">Yıldızlı kişi ⭐</string>
+
+    <!-- Theme Selector Card -->
+    <string name="theme_card_title">Uygulama teması</string>
+    <string name="theme_card_subtitle">Tercih ettiğiniz görünümü seçin</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_system_desc">Cihaz sistem temasını takip et</string>
+    <string name="theme_light_desc">Her zaman açık görünüm kullan</string>
+    <string name="theme_dark_desc">Her zaman koyu görünüm kullan</string>
+
+    <!-- Language Selector -->
+    <string name="settings_language">Dil</string>
+    <string name="language_dialog_title">Dil seçin</string>
+    <string name="language_system">Sistem dili</string>
+
+    <!-- VIP Contacts Section -->
+    <string name="vip_section_title">VIP kişiler</string>
+    <string name="vip_empty_title">Henüz VIP kişi yok</string>
+    <string name="vip_empty_desc">Telefonunuz sessizde veya Rahatsız Etmeyin modunda olsa bile aramalarının her zaman çalmasını istediğiniz önemli kişileri ekleyin.</string>
+    <string name="vip_delete_cd">VIP listesinden kaldır</string>
+
+    <!-- Add Contact Menu & BottomSheet -->
+    <string name="fab_add_vip">VIP kişi ekle</string>
+    <string name="add_sheet_title">VIP kişi ekle</string>
+    <string name="add_sheet_subtitle">Kişiyi nasıl eklemek istersiniz?</string>
+    <string name="add_from_phonebook_title">Kişilerden seç</string>
+    <string name="add_from_phonebook_subtitle">Doğrudan adres defterinizden bir kişi seçin</string>
+    <string name="add_manually_title">Elle gir</string>
+    <string name="add_manually_subtitle">Ad ve telefon numarasını kendiniz yazın</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">Yeni VIP kişi</string>
+    <string name="manual_dialog_subtitle">Aramalarının çalmasını istediğiniz kişinin bilgilerini girin</string>
+    <string name="manual_name_label">Ad</string>
+    <string name="manual_name_placeholder">örn. Annem, İş, Doktor</string>
+    <string name="manual_phone_label">Telefon numarası</string>
+    <string name="manual_phone_placeholder">+90 532 123 45 67</string>
+    <string name="manual_add_btn">Listeye ekle</string>
+
+    <!-- Common Actions -->
+    <string name="action_ok">Bitti</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_back">Geri</string>
+
+    <!-- Days of Week Short -->
+    <string name="day_mon">Pzt</string>
+    <string name="day_tue">Sal</string>
+    <string name="day_wed">Çar</string>
+    <string name="day_thu">Per</string>
+    <string name="day_fri">Cum</string>
+    <string name="day_sat">Cmt</string>
+    <string name="day_sun">Paz</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_title">Expressive Bypass etkin</string>
+    <string name="notification_desc">VIP aramalar Rahatsız Etmeyin modunda çalacak</string>
+    <string name="notification_channel_name">Arka Plan Koruma Hizmeti</string>
+    <string name="notification_channel_desc">VIP aramaları algılamak için hizmeti arka planda çalıştırır</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_subtitle_active">Etkin (%1$d VIP)</string>
+    <string name="tile_subtitle_inactive">Kapalı</string>
+    <string name="qs_tile_title">Hızlı Ayarlar kutucuğu</string>
+    <string name="qs_tile_desc">Hizmeti doğrudan bildirim panelinden açıp kapatın</string>
+    <string name="qs_tile_added_desc">Hızlı Ayarlar\'a eklendi</string>
+    <string name="qs_tile_action_add">Ekle</string>
+    <string name="qs_tile_result_added">Hızlı Ayarlar kutucuğu eklendi</string>
+    <string name="qs_tile_result_already_added">Kutucuk zaten Hızlı Ayarlar\'da</string>
+    <string name="qs_tile_result_error">Otomatik eklenemedi — Hızlı Ayarlar düzenleyicisinden ekleyin</string>
+
+    <!-- Accessibility / Actions -->
+    <string name="cd_open_menu">Menüyü aç</string>
+    <string name="cd_close_menu">Menüyü kapat</string>
+    <string name="turn_on_format">%1$s aç</string>
+    <string name="turn_off_format">%1$s kapat</string>
+
+    <!-- Canonical AOSP Subpage Sections & Footer -->
+    <string name="who_can_reach_title">Size kimler ulaşabilir</string>
+    <string name="sound_and_rules_title">Ses ve zamanlama</string>
+    <string name="system_and_logs_title">Etkinlik ve sistem</string>
+    <string name="aosp_footer_info">Expressive Bypass, seçili kişilerden gelen aramalarda zil sesi seviyesini otomatik olarak yükseltir ve arama biter bitmez Sessiz veya Rahatsız Etmeyin modunu geri yükler.</string>
+
+    <!-- About & Updates -->
+    <string name="about_app">Uygulama hakkında</string>
+    <string name="about_app_desc">Sürüm, geliştirici ve güncellemeler</string>
+    <string name="about_update_badge">Güncelleme</string>
+    <string name="about_developer_role">Geliştirici</string>
+    <string name="about_copy_version">Sürümü kopyala</string>
+    <string name="about_version_copied">Sürüm bilgisi panoya kopyalandı</string>
+    <string name="copied_short">Kopyalandı</string>
+    <string name="about_section_project">Proje ve güncellemeler</string>
+    <string name="about_update_available">Yeni sürüm mevcut: %1$s</string>
+    <string name="about_report_bug">Hata bildir</string>
+    <string name="about_report_bug_desc">GitHub\'da sorun bildirin veya özellik önerin</string>
+    <string name="about_licenses">Açık kaynak lisansları</string>
+    <string name="about_licenses_desc">GNU GPL v3.0 ve üçüncü taraf kütüphaneler</string>
+    <string name="about_license_app_title">GNU General Public License v3.0</string>
+    <string name="about_license_app_desc">Expressive Bypass özgür, copyleft açık kaynak yazılımdır. GPLv3 kapsamında çalıştırabilir, inceleyebilir, paylaşabilir ve değiştirebilirsiniz.</string>
+    <string name="about_license_view_full">Tam lisansı GitHub\'da görüntüle</string>
+    <string name="about_libraries_title">Üçüncü taraf kütüphaneler</string>
+
+    <!-- Update Checker -->
+    <string name="settings_check_updates">Güncellemeleri kontrol et</string>
+    <string name="settings_check_updates_desc">GitHub\'da daha yeni bir sürüm olup olmadığını kontrol et</string>
+    <string name="settings_check_updates_on_start">Başlangıçta güncellemeleri kontrol et</string>
+    <string name="settings_check_updates_on_start_desc">Yeni Expressive Bypass sürümlerini otomatik olarak ara</string>
+    <string name="update_dialog_title">Yeni sürüm mevcut</string>
+    <string name="update_dialog_download">İndir</string>
+    <string name="update_dialog_later">Sonra</string>
+    <string name="update_checking">Güncellemeler kontrol ediliyor…</string>
+    <string name="update_no_updates">En son sürümü kullanıyorsunuz</string>
+    <string name="update_error">Güncelleme kontrol hatası: %1$s</string>
+
+    <!-- Support Developer -->
+    <string name="support_development">Geliştirmeyi destekle</string>
+    <string name="support_dev_title">Geliştiriciyi destekle</string>
+    <string name="support_dev_subtitle">Expressive Bypass ücretsiz, açık kaynak ve reklamsızdır. Küçük bir ikramla geliştirmeyi destekleyin!</string>
+    <string name="support_treat_button">Geliştiriciye ısmarla</string>
+    <string name="support_tier_label">Tribute için destek seçimi</string>
+    <string name="support_tier_energy">İçecek</string>
+    <string name="support_tier_lunch">Yemek</string>
+    <string name="support_tier_fullhouse">Kombo</string>
+    <string name="support_payment_boosty_desc">Kartlar (RU/Dünya)</string>
+    <string name="support_payment_tribute_desc">Uluslararası kartlar, kripto</string>
+    <string name="crypto_wallets">Kripto cüzdanlar (USDT)</string>
+    <string name="address_copied">Adres panoya kopyalandı</string>
+    <string name="copy_address">Adresi kopyala</string>
+</resources>
