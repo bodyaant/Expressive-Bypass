@@ -1,4 +1,4 @@
-BypassYou is an Android application built with Jetpack Compose and Material 3 Expressive design. It allows specified VIP contacts to bypass the phone's silent, vibrate, or Do Not Disturb (DND) modes with an emergency audible ringtone, ensuring you never miss critical calls.
+Expressive Bypass is an Android application built with Jetpack Compose and Material 3 Expressive design. It allows specified VIP contacts to bypass the phone's silent, vibrate, or Do Not Disturb (DND) modes with an emergency audible ringtone, ensuring you never miss critical calls.
 
 Features:
 - Non-Destructive Sound Bypass: Plays alarms safely via AudioAttributes.USAGE_ALARM without altering or messing up system ringer/notification volume sliders on MIUI, OneUI, or AOSP.
