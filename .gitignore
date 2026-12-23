@@ -1,5 +1,8 @@
 *.iml
 .gradle
+.idea
+.kotlin
+build
 /local.properties
 /.idea/caches
 /.idea/libraries
@@ -13,5 +16,8 @@
 .externalNativeBuild
 .cxx
 local.properties
-.idea
+app/build/
+build.log
+app/release
+/references/
 tools/screenshots/
